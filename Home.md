@@ -1,1 +1,2 @@
-<h1>This E-Health Care Portal which is able to catch the pics of reports and Extract the data from it. </h1>
+
+<h1 style="color:red;"> The  Digital E-Health Care Portal </h1>
